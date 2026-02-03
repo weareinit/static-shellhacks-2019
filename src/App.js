@@ -1,8 +1,9 @@
+import React from "react";
 import "./css/App.css";
-import AppRouter from "./navigation";
+import Landing from "./pages/landing";
 
 const App = () => {
-  return AppRouter;
+  return <Landing />;
 };
 
 export default App;

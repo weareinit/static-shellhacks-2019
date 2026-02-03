@@ -50,7 +50,7 @@ const Main = ({
               </p>
             </div>
             <div className="main-section-buttons-container ">
-              <a href="https://shellhacks.net/">
+              <a href="https:/2020.shellhacks.net/">
                 <Button
                   title="2020 Site"
                   action={() => { }}
